@@ -4,9 +4,9 @@ Software Engineer
 
 ## About
 
-- <!-- add a one-line bio, e.g. "Backend engineer focused on distributed systems" -->
-- <!-- add location, e.g. "Based in ___" -->
-- <!-- add what you're currently working on or learning -->
+- Platform engineer focused on data pipelines and ML infrastructure
+- Based in Raleigh, NC
+- Building AI/ML data pipelines and cloud infrastructure on Azure by day; hacking on web scraping and open-source models by night
 
 ## Tech Stack
 

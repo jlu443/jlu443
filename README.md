@@ -36,9 +36,3 @@ By night, I build web scraping solutions and experiment with open-source models.
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-## GitHub Stats
-
-![jlu443's GitHub stats](https://github-readme-stats.vercel.app/api?username=jlu443&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jlu443&layout=compact&theme=default)
-![GitHub Streak](https://streak-stats.demolab.com/?user=jlu443&theme=default)

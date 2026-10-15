@@ -1,14 +1,8 @@
 # Jason Lu
 
-**Platform Engineer (MLOps) at MetLife. Building AI/ML data pipelines and cloud infrastructure on Azure.**
+**Security Engineer at Cisco. **
 
 [Website](https://jlu443.github.io/) | [LinkedIn](https://www.linkedin.com/in/jason-lu-5333a9252)
-
-## What I'm Building
-
-Building MLOps infrastructure at MetLife — automated Python NLP pipelines that turn unstructured regulatory text into structured features, Hugging Face embedding models served through Azure Machine Learning endpoints, and reusable Terraform infrastructure modules delivered through InnerSource. The pipelines run against SQL databases containerized with Docker via Rancher Desktop to meet enterprise compliance requirements, and my CI/CD work in Azure DevOps bakes Veracode and SonarQube security guardrails directly into the pipeline.
-
-By night, I build web scraping solutions and experiment with open-source models. Before MetLife, I earned my BSc in Computer Science at [North Carolina State University](https://www.ncsu.edu/), where I researched time-series forecasting across XGBoost, LightGBM, LSTM, and Transformer architectures.
 
 ## Tech Stack
 
